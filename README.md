@@ -4,9 +4,9 @@ Official Windows installers for the MuffinPOS till: the counter app for restaura
 
 ## Download
 
-**Latest version: 1.0.14 (build 16)**, released December 2, 2026.
+**Latest version: 1.0.15 (build 17)**, released December 3, 2026.
 
-- [Download MuffinPOS-POS-Setup-1.0.14-b16.exe](https://github.com/centraltechnologies/muffinpos_desktop_application/releases/download/v1.0.14-b16/MuffinPOS-POS-Setup-1.0.14-b16.exe) (32.9 MB)
+- [Download MuffinPOS-POS-Setup-1.0.15-b17.exe](https://github.com/centraltechnologies/muffinpos_desktop_application/releases/download/v1.0.15-b17/MuffinPOS-POS-Setup-1.0.15-b17.exe) (33.0 MB)
 - [All releases](https://github.com/centraltechnologies/muffinpos_desktop_application/releases)
 - [Download page on muffinpos.com](https://muffinpos.com/resources/download)
 
@@ -33,13 +33,14 @@ The till checks for new versions by itself. When one is ready it shows **Update 
 Each release lists the installer's SHA-256. Check it in PowerShell before installing:
 
 ```powershell
-Get-FileHash .\MuffinPOS-POS-Setup-1.0.14-b16.exe -Algorithm SHA256
+Get-FileHash .\MuffinPOS-POS-Setup-1.0.15-b17.exe -Algorithm SHA256
 ```
 
 ## Release history
 
 | Version | Build | Released | Highlights | Installer |
 | --- | --- | --- | --- | --- |
+| [1.0.15](https://github.com/centraltechnologies/muffinpos_desktop_application/releases/tag/v1.0.15-b17) | 17 | December 3, 2026 | Print and discard parked orders; clearer scanners and customer display | [Download](https://github.com/centraltechnologies/muffinpos_desktop_application/releases/download/v1.0.15-b17/MuffinPOS-POS-Setup-1.0.15-b17.exe) (33.0 MB) |
 | [1.0.14](https://github.com/centraltechnologies/muffinpos_desktop_application/releases/tag/v1.0.14-b16) | 16 | December 2, 2026 | Variations and extras on the sale screen; sturdier dialogs and order badges | [Download](https://github.com/centraltechnologies/muffinpos_desktop_application/releases/download/v1.0.14-b16/MuffinPOS-POS-Setup-1.0.14-b16.exe) (32.9 MB) |
 | [1.0.13](https://github.com/centraltechnologies/muffinpos_desktop_application/releases/tag/v1.0.13-b15) | 15 | November 30, 2026 | Clear Sign out vs System logout; service tax and duration on the till | [Download](https://github.com/centraltechnologies/muffinpos_desktop_application/releases/download/v1.0.13-b15/MuffinPOS-POS-Setup-1.0.13-b15.exe) (32.9 MB) |
 | [1.0.12](https://github.com/centraltechnologies/muffinpos_desktop_application/releases/tag/v1.0.12-b14) | 14 | November 24, 2026 | Offline outbox for inventory, refunds, and more | [Download](https://github.com/centraltechnologies/muffinpos_desktop_application/releases/download/v1.0.12-b14/MuffinPOS-POS-Setup-1.0.12-b14.exe) (32.8 MB) |
